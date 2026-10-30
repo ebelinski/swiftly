@@ -1,6 +1,7 @@
 _site
 .sass-cache
-.jekyll-metadata
 .jekyll-cache
-public/
+.jekyll-metadata
 .DS_Store
+vendor
+.claude/settings.local.json
