@@ -12,7 +12,7 @@ description: Swiftly is a one-stop quick reference spot for Swift developers, co
 author: Eugene Belinski
 
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site
+url: "https://swiftly.dev" # the base hostname & protocol for your site
 
 # Build settings
 markdown: kramdown
