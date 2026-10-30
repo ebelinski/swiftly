@@ -26,14 +26,3 @@ collections:
   subpages:
     output: true
     permalink: /:name
-
-sass:
-  style: compressed
-  sourcemap: never
-  quiet_deps: true
-  silence_deprecations:
-    - import
-    - global-builtin
-    - color-functions
-    - slash-div
-    - if-function
